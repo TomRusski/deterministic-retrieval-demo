@@ -1,0 +1,12 @@
+target-version = "py312"
+line-length = 100
+exclude = [".venv", "**/site-packages/**", "**/typeshed-fallback/**"]
+
+[lint]
+# E/F — базовые ошибки, I — импорты, B — багоопасные конструкции,
+# UP — современный синтаксис, C4 — лишние вызовы коллекций.
+select = ["E", "F", "I", "B", "UP", "C4"]
+ignore = ["E501"]   # длину строк контролирует форматтер, не линтер
+
+[lint.per-file-ignores]
+"tests/*" = ["B011"]   # assert в тестах — норма

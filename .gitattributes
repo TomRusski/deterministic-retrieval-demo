@@ -1,0 +1,4 @@
+# Win11 + WSL: фиксируем LF, иначе bash/psql спотыкаются о CRLF
+* text=auto eol=lf
+*.png binary
+*.pdf binary
